@@ -4,6 +4,7 @@ import { Mail, User, Eye, EyeOff } from 'lucide-react';
 import { useAuthStore } from '../store/auth';
 import { Button } from '../components/ui/Button';
 import { Input } from '../components/ui/Input';
+import logo from '../assets/logo.png';
 
 export function Auth() {
   const navigate = useNavigate();
@@ -40,9 +41,7 @@ export function Auth() {
     <div className="min-h-[80vh] flex items-center justify-center px-4 py-12">
       <div className="w-full max-w-md">
         <div className="text-center mb-8">
-          <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-primary to-primary-light flex items-center justify-center text-white font-bold text-2xl mx-auto mb-4 shadow-lg">
-            A
-          </div>
+          <img src={logo} alt="ARTAN" className="w-20 h-20 rounded-2xl object-contain mx-auto mb-4 shadow-lg bg-white/5" />
           <h1 className="text-2xl font-bold text-primary">ARTAN</h1>
           <p className="text-text-muted text-sm mt-1">فروشگاه اینترنتی آرتان</p>
         </div>

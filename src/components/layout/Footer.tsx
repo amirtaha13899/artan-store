@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { Globe, Send, MessageCircle, Phone, Mail, MapPin } from 'lucide-react';
+import logo from '../../assets/logo.png';
 
 export function Footer() {
   return (
@@ -8,7 +9,7 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div>
             <div className="flex items-center gap-2 mb-4">
-              <div className="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center font-bold text-lg">A</div>
+              <img src={logo} alt="ARTAN" className="w-11 h-11 rounded-xl object-contain bg-white/10 p-1" />
               <div>
                 <div className="text-xl font-bold">ARTAN</div>
                 <div className="text-xs text-white/60">فروشگاه اینترنتی آرتان</div>

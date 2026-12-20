@@ -3,6 +3,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import { Search, ShoppingCart, User, Menu, X, Heart, LogOut, Package } from 'lucide-react';
 import { useCartStore } from '../../store/cart';
 import { useAuthStore } from '../../store/auth';
+import logo from '../../assets/logo.png';
 
 
 const NAV = [
@@ -37,9 +38,7 @@ export function Header() {
         <div className="flex items-center justify-between h-16 gap-4">
           {/* Logo */}
           <Link to="/" className="flex items-center gap-2 shrink-0">
-            <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-primary to-primary-light flex items-center justify-center text-white font-bold text-lg shadow-md">
-              A
-            </div>
+            <img src={logo} alt="ARTAN" className="w-11 h-11 rounded-xl object-contain shadow-md bg-white/5" />
             <div className="hidden sm:block">
               <div className="text-xl font-bold text-primary leading-none">ARTAN</div>
               <div className="text-[10px] text-text-muted leading-none mt-0.5">فروشگاه اینترنتی آرتان</div>

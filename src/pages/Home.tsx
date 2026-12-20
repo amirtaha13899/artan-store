@@ -4,6 +4,7 @@ import { motion } from 'framer-motion';
 import { ChevronLeft, ChevronRight, Truck, Shield, RotateCcw, Headphones, ArrowLeft } from 'lucide-react';
 import { getCategories, getProducts, getBanners } from '../lib/api';
 import { ProductCard } from '../components/product/ProductCard';
+import banner from '../assets/banner.png';
 import type { Category, Product, Banner } from '../types';
 
 export function Home() {
@@ -208,7 +209,7 @@ export function Home() {
       {/* Promo banner */}
       <section className="max-w-7xl mx-auto px-4 mt-16">
         <div className="relative rounded-3xl overflow-hidden h-64 md:h-80 shadow-xl">
-          <img src="https://images.unsplash.com/photo-1472851294608-062f824d29cc?w=1600" alt="promo" className="w-full h-full object-cover" />
+          <img src={banner} alt="promo" className="w-full h-full object-cover" />
           <div className="absolute inset-0 bg-gradient-to-r from-primary/90 to-primary/40" />
           <div className="absolute inset-0 flex items-center px-8 md:px-16">
             <div className="text-white max-w-md">
